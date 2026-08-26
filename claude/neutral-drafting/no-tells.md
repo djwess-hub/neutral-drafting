@@ -40,7 +40,7 @@ These come from Reinhart, Markey, Laudenbach and others (2025), "Do LLMs write l
 Two tiers, in `lexicon/`.
 
 - **Tier 1** (`tier1_words.txt`, about 50 stems). Words that almost never belong in book prose in their abstract sense. Each occurrence is reported for the writer to judge. "Tapestry," "delve," "testament," "underscore," "pivotal," "realm," "showcase," "intricate," "garner," "bolster," "foster," "leverage," "navigate" (abstract), "landscape" (abstract), "journey" (abstract).
-- **Tier 2** (`kobak_style_words.txt`, 407 words, MIT). The style words that rose sharply in 15 million PubMed abstracts after 2022. Many are ordinary in book prose ("across," "approach," "assess"). So the checker reports their density per 1,000 words against the human baseline, and never flags them one by one.
+- **Tier 2** (`kobak_style_words.txt`, 433 words, MIT). The style words that rose sharply in 15 million PubMed abstracts after 2022. Many are ordinary in book prose ("across," "approach," "assess"). So the checker reports their density per 1,000 words against the human baseline, and never flags them one by one.
 
 Phrase tells are in `tell_phrases.txt` and are reported one by one.
 
