@@ -1,0 +1,9 @@
+On a Tuesday in March, a nurse in Winnipeg named Ellen Park counted the sponges twice and came up one short. The surgeon had already started to close. She said so, out loud, in the flat voice she used for numbers, and the room went quiet while two people lifted the drapes and looked. The sponge was under the retractor. It took forty seconds to find.
+
+The pause that made her count possible is called a surgical safety checklist. It is a printed card with nineteen questions on it, and a team reads it aloud three times during an operation, once before anaesthesia, once before the first cut, and once before the patient leaves the room. The questions are plain. Is this the right patient. Is this the right side. Has everyone in the room said their name. Has the count been done.
+
+The card came out of a study that the World Health Organization ran in eight hospitals in 2008, four of them in rich countries and four in poor ones. Before the checklist, about one patient in nine had a serious complication. After it, about one in fourteen. Deaths fell by almost half. The hospitals had spent nothing on new equipment and had hired nobody. They had printed a card.
+
+Not every hospital that printed the card got the same result. In Ontario, a later study of a hundred hospitals found almost no change after the checklist was made mandatory, and the people who ran that study thought they knew why. A card that a clerk ticks at the end of the day is not a pause. A card that a nurse reads aloud while the surgeon waits is one. The difference is whether anyone in the room is allowed to stop the operation.
+
+Ellen Park has read the card several thousand times. I asked her whether it still felt like anything. She thought about it. "It feels like the one part of the day where I know the surgeon is listening," she said. Then she went back in.
