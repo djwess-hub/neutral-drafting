@@ -18,7 +18,7 @@ The register is neutral. It carries no author's signature. You add your voice on
 ## Requirements
 
 - Claude Code.
-- Python 3.8 or newer. The scripts use only the standard library.
+- Python 3.8+. The scripts use only the standard library.
 - Network access, only if you rebuild the baseline.
 
 ## Install
@@ -55,7 +55,7 @@ Files land here:
 /book-draft notes/chapter-3.md
 ```
 
-If you have not given a brief, the skill asks for one. The brief covers the reader, the section's job, the mode, and whether the "I" is on the page. The skill then shows you a one-paragraph plan, drafts, and runs the checker. It returns the draft with a list of `[gap]` markers where your notes did not supply what the prose needed. It does not invent facts, quotations, or memories.
+If you have not given a brief, then the skill asks for one. The brief covers the reader, the section's job, the mode, and whether the "I" is on the page. The skill then shows you a one-paragraph plan, drafts, and runs the checker. It returns the draft with a list of `[gap]` markers where your notes did not supply what the prose needed. It does not invent facts, quotations, or memories.
 
 ### Revise a chapter
 
@@ -79,7 +79,7 @@ python3 ~/.claude/skills/flow-check/flow_check.py --stdin < draft.txt
 python3 ~/.claude/skills/flow-check/flow_check.py --json chapters/chapter-3.md
 ```
 
-Every number is shown beside the band where most human book prose falls. Outside the band is a prompt to look, not a verdict.
+Every number is shown beside the band for most human prose in books. Outside the band is a prompt to look, not a verdict.
 
 ### Build a voice profile
 
@@ -112,7 +112,7 @@ Voice profiles and writing samples stay on your machine. The repo's `.gitignore`
 
 ## How the rules were made
 
-The register comes from measurements of about 100,000 words of published narrative nonfiction by five authors. It measures them. It does not imitate them. The tells come from three places. Wikipedia's essay on the signs of machine-generated writing. Two peer-reviewed word studies, Kobak et al. 2025 (released under the MIT licence) and Juzek and Ward 2024. The grammatical findings in Reinhart et al. 2025, published in PNAS. `eval/RESULTS.md` shows the checker separating default machine prose from human prose and from prose written to the rules. It also states the limits of that test.
+The register comes from measurements of about 100,000 words of published narrative nonfiction by five authors. It measures them. It does not imitate them. The tells come from three places. Wikipedia's essay on the signs of machine-generated writing. Two peer-reviewed word studies, Kobak et al. 2025 (released under a permissive open-source licence, MIT) and Juzek and Ward 2024. The grammatical findings in Reinhart et al. 2025, published in the Proceedings of the National Academy of Sciences (PNAS). `eval/RESULTS.md` shows the checker separating default machine prose from human prose and from prose written to the rules. It also states the limits of that test.
 
 ## Edit the rules
 
