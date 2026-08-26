@@ -1,0 +1,56 @@
+# Tier 1 word list. Each occurrence is reported for the writer to judge.
+# Words that almost never belong in book prose in their abstract sense. Compiled from
+# Juzek and Ward (2024) "Why does ChatGPT delve so much" (21 focal words), the vocabulary
+# section of Wikipedia's "Signs of AI writing" essay, and Reinhart et al. (2025), PNAS.
+# A word is listed once per stem; the checker matches the stem at the start of a word.
+# Words marked (abstract) are fine in their literal sense: a real landscape, a real journey.
+additionally
+akin
+amidst
+beacon
+bolster
+camaraderie
+cutting-edge
+delv
+elevat
+embark
+empower
+ever-evolving
+fast-paced
+foster
+furthermore
+game-changer
+garner
+groundbreaking
+holistic
+interplay
+intricac
+intricate
+invaluable
+journey
+landscape
+leverag
+meticulous
+moreover
+multifaceted
+myriad
+navigat
+nuanced
+palpable
+paradigm
+pivotal
+plethora
+realm
+resonat
+robust
+seamless
+showcas
+symphony
+synergy
+tapestry
+testament
+transformative
+underscor
+unleash
+unlock
+vibrant

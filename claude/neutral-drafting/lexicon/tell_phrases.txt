@@ -1,0 +1,67 @@
+# Phrase tells. Each occurrence is reported. Case-insensitive, matched as plain substrings.
+# Sources: Wikipedia "Signs of AI writing" (phrasal templates section), the tropes.fyi list,
+# and the structural section of no-tells.md. Wording here is original.
+it's worth noting
+it is worth noting
+it's important to note
+it is important to note
+it's important to remember
+importantly,
+interestingly,
+notably,
+crucially,
+here's the thing
+here's the kicker
+here's the catch
+the truth is
+the reality is
+it turns out
+as it turns out
+think of it as
+imagine a world
+in today's fast-paced
+at the end of the day
+in the realm of
+a testament to
+plays a crucial role
+plays a pivotal role
+plays a vital role
+navigate the complexities
+delve into
+dive deep
+deep dive
+rich tapestry
+game-changer
+in conclusion
+to sum up
+in summary
+overall,
+ultimately,
+let's explore
+let's dive
+let's unpack
+that's not all
+but that's not all
+the result?
+the answer?
+the catch?
+the problem?
+the bottom line
+make no mistake
+let me be clear
+to be honest
+i'll be honest
+frankly,
+in other words,
+put simply,
+simply put,
+not just
+not only
+not merely
+more than just
+nothing short of
+a world where
+in a world where
+serves as a
+stands as a
+boasts a

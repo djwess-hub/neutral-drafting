@@ -1,0 +1,76 @@
+# Transition words and phrases, for the density measure only. Original list.
+# The checker counts the share of sentences that open with, or contain, one of these.
+# The healthy band comes from baseline.json, not from a fixed number.
+however
+therefore
+thus
+moreover
+furthermore
+in addition
+additionally
+consequently
+as a result
+for example
+for instance
+in other words
+in contrast
+by contrast
+on the other hand
+meanwhile
+nevertheless
+nonetheless
+similarly
+likewise
+first
+second
+third
+finally
+next
+then
+so
+yet
+still
+instead
+because
+since
+although
+though
+while
+whereas
+after
+before
+until
+when
+once
+later
+eventually
+at the same time
+in short
+in sum
+in the end
+indeed
+in fact
+of course
+admittedly
+granted
+that said
+even so
+above all
+in particular
+specifically
+namely
+hence
+accordingly
+otherwise
+besides
+also
+again
+afterward
+afterwards
+earlier
+soon
+now
+today
+here
+but
+and
